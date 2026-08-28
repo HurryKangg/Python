@@ -39,8 +39,8 @@ print("Hello World")
 # print('tong', tinh_tong(1))
 
 print(list(range(10)))
-print(list(range(1,11+1)))
+print(list(range(1,11)))
 # start = 1 điểm ban đầu
 # stop = 10 bước dừng lại ko bao gồm số cuối
-# step = 2 khoảng cách
+# step = 2 bước nhảy
 print(list(range(2,11,2)))

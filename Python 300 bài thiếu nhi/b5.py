@@ -1,6 +1,6 @@
 def diemtrungbinhmon(diem):
     return sum(diem)/len(diem)
-def tinhdiemtrungbin(xeploai):
+def tinhdiemtrungbinh(xeploai):
     if xeploai >= 8.5:
         return "Xuất Sắc"
     elif xeploai <= 8:
@@ -25,7 +25,7 @@ try:
             diem.append(nhap_diem)
             if len(diem) == nhap_so_luong_mon:
                 trungbinhmon = diemtrungbinhmon(diem)
-                xeploaihocluc = tinhdiemtrungbin(trungbinhmon)
+                xeploaihocluc = tinhdiemtrungbinh(trungbinhmon)
                 print(f"Điểm trung bình môn là: {trungbinhmon:.2f}")
                 print(f"Xếp loại: {xeploaihocluc}")
 except ValueError:

@@ -23,6 +23,7 @@ class HocSinh:
             return "Học Sinh Trung Bình"
         else:
             return "Học Sinh Yếu"
-hs = HocSinh("Huỳnh Võ Anh Khang", 18, "Trường Cao Đẳng Kinh Tế-Kỹ Thuật TPHCM", '12D4', 8.24, 'Đường Lò Gốm')
-hs.HeThongThongTin()
-print(f"Xếp Loại: {hs.diem_trung_binh()}")
+if __name__ == "__main__":
+    hs = HocSinh("Huỳnh Võ Anh Khang", 18, "Trường Cao Đẳng Kinh Tế-Kỹ Thuật TPHCM", '12D4', 8.24, 'Đường Lò Gốm')
+    hs.HeThongThongTin()
+    print(f"Xếp Loại: {hs.diem_trung_binh()}")
